@@ -155,6 +155,6 @@ Keçmiş ayların gəliri azaldı, çünki noyabr faylı 8 əvvəlki sifarişin 
 
 ---
 
-Tapşırığa sərf etdiyim təxmini vaxt: **[öz real vaxtınızı yazın]**.
+Tapşırığa sərf etdiyim təxmini vaxt: **Təxmini 7 saat(ilkin baxış, coding, AI Prompting, review, testing və pushing nəzərə alınmaqla)**.
 
 AI istifadəsi: **ChatGPT-dən Python/SQL qaralamasını sadələşdirmək, təmizləmə qərarlarını yoxlamaq və README-ni hazırlamaqda istifadə etmişəm; kodu özüm oxuyub yerli PostgreSQL-də test etdikdən sonra təhvil verirəm. [Son cümləni yalnız bunu həqiqətən etdikdən sonra saxlayın.]**
